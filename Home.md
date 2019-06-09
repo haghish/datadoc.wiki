@@ -3,6 +3,6 @@ Program documentation
 
 The package includes the following documentation files:
 
-- [[datadoc]], describing the _datadoc.ado__ program. the documentation is written within the script file
+- __[[datadoc]]__, describing the [_datadoc.ado_](https://github.com/haghish/datadoc/blob/master/datadoc.ado) program. the documentation is written within the script file
 
 
